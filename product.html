@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nước Mắm Hoàng Gia — Premium Fish Sauce 500ml | Việt TV Australia Shop</title>
+    <meta name="description" content="Buy authentic Nước Mắm Hoàng Gia premium fish sauce. Traditional Vietnamese recipe, perfect for your kitchen. Delivered Australia-wide.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Product Detail Specific */
+        .vt-pd-hero { background: var(--bg-light); padding: 20px 0 0; }
+        .vt-breadcrumb { display: flex; gap: 8px; font-size: 0.85rem; color: var(--text-light); padding: 16px 0; }
+        .vt-breadcrumb a { color: var(--text-body); }
+        .vt-breadcrumb a:hover { color: var(--vt-red); }
+
+        .vt-pd-layout { display: flex; gap: 50px; padding: 30px 0 70px; align-items: flex-start; }
+        .vt-pd-gallery { flex: 0 0 50%; }
+        .vt-pd-info { flex: 1; }
+
+        .vt-pd-main-img { background: var(--bg-white); border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 30px; display: flex; align-items: center; justify-content: center; min-height: 450px; margin-bottom: 16px; }
+        .vt-pd-main-img img { max-height: 380px; object-fit: contain; }
+
+        .vt-pd-thumbs { display: flex; gap: 12px; }
+        .vt-pd-thumb { width: 80px; height: 80px; background: var(--bg-white); border: 2px solid var(--border-light); border-radius: 10px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: border-color 0.2s; padding: 8px; }
+        .vt-pd-thumb:hover, .vt-pd-thumb.active { border-color: var(--vt-red); }
+        .vt-pd-thumb img { max-height: 55px; object-fit: contain; }
+
+        .vt-pd-badge { display: inline-block; background: var(--vt-red); color: #fff; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; padding: 5px 14px; border-radius: 20px; margin-bottom: 12px; }
+        .vt-pd-title { font-size: 2rem; margin-bottom: 12px; line-height: 1.3; }
+        .vt-pd-rating { display: flex; align-items: center; gap: 6px; margin-bottom: 16px; }
+        .vt-pd-rating i { color: var(--vt-gold); font-size: 0.9rem; }
+        .vt-pd-rating span { color: var(--text-light); font-size: 0.85rem; }
+        .vt-pd-rating a { color: var(--vt-red); font-size: 0.85rem; margin-left: 4px; }
+
+        .vt-pd-price-box { display: flex; align-items: baseline; gap: 14px; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--border-light); }
+        .vt-pd-price-big { font-size: 2.2rem; font-weight: 800; color: var(--vt-red); }
+        .vt-pd-price-old-big { font-size: 1.2rem; color: var(--text-light); text-decoration: line-through; }
+        .vt-pd-save { background: rgba(45,138,78,0.1); color: var(--success); font-size: 0.8rem; font-weight: 700; padding: 4px 12px; border-radius: 20px; }
+
+        .vt-pd-desc { color: var(--text-body); font-size: 0.95rem; line-height: 1.8; margin-bottom: 24px; }
+
+        .vt-pd-meta { list-style: none; margin-bottom: 24px; }
+        .vt-pd-meta li { display: flex; gap: 10px; padding: 8px 0; font-size: 0.9rem; color: var(--text-body); border-bottom: 1px solid var(--bg-warm); }
+        .vt-pd-meta li strong { color: var(--text-dark); min-width: 120px; }
+
+        .vt-pd-qty { display: flex; gap: 16px; align-items: center; margin-bottom: 24px; }
+        .vt-qty-label { font-weight: 600; font-size: 0.9rem; }
+        .vt-qty-control { display: flex; border: 1px solid var(--border-light); border-radius: 8px; overflow: hidden; }
+        .vt-qty-btn { width: 42px; height: 42px; border: none; background: var(--bg-warm); cursor: pointer; font-size: 1rem; font-family: var(--font-body); color: var(--text-dark); transition: background 0.2s; display: flex; align-items: center; justify-content: center; }
+        .vt-qty-btn:hover { background: var(--border-light); }
+        .vt-qty-val { width: 50px; height: 42px; border: none; text-align: center; font-size: 1rem; font-weight: 600; font-family: var(--font-body); background: var(--bg-white); border-left: 1px solid var(--border-light); border-right: 1px solid var(--border-light); }
+
+        .vt-pd-buttons { display: flex; gap: 12px; margin-bottom: 30px; }
+        .vt-pd-buttons .btn { flex: 1; justify-content: center; padding: 16px 24px; font-size: 1rem; }
+
+        .vt-pd-trust-row { display: flex; gap: 24px; padding: 20px; background: var(--bg-warm); border-radius: var(--radius); }
+        .vt-pd-trust-item { display: flex; align-items: center; gap: 8px; font-size: 0.8rem; font-weight: 600; color: var(--text-body); }
+        .vt-pd-trust-item i { color: var(--vt-gold); font-size: 1rem; }
+
+        /* Tabs */
+        .vt-pd-tabs { border-bottom: 2px solid var(--border-light); display: flex; gap: 0; margin-bottom: 30px; }
+        .vt-pd-tab { padding: 14px 28px; font-weight: 600; font-size: 0.95rem; color: var(--text-light); cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -2px; transition: all 0.2s; background: none; border-top: none; border-left: none; border-right: none; font-family: var(--font-body); }
+        .vt-pd-tab:hover { color: var(--text-dark); }
+        .vt-pd-tab.active { color: var(--vt-red); border-bottom-color: var(--vt-red); }
+        .vt-tab-content { color: var(--text-body); font-size: 0.95rem; line-height: 1.8; }
+        .vt-tab-content h3 { font-family: var(--font-body); font-size: 1.1rem; margin-bottom: 12px; }
+        .vt-tab-content ul { list-style: disc; padding-left: 20px; margin-bottom: 16px; }
+        .vt-tab-content ul li { margin-bottom: 6px; }
+
+        /* Reviews */
+        .vt-review { display: flex; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--border-light); }
+        .vt-review-avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--vt-red); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1rem; flex-shrink: 0; }
+        .vt-review-header { display: flex; justify-content: space-between; margin-bottom: 6px; }
+        .vt-review-name { font-weight: 700; font-size: 0.9rem; }
+        .vt-review-date { color: var(--text-light); font-size: 0.8rem; }
+        .vt-review-stars { margin-bottom: 8px; }
+        .vt-review-stars i { color: var(--vt-gold); font-size: 0.8rem; }
+        .vt-review-text { font-size: 0.9rem; color: var(--text-body); line-height: 1.6; }
+
+        @media (max-width: 991px) { .vt-pd-layout { flex-direction: column; } .vt-pd-gallery { flex: unset; width: 100%; } .vt-pd-trust-row { flex-wrap: wrap; } }
+    </style>
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="vt-top-bar">
+        <div class="container flex-between">
+            <div>
+                <a href="mailto:shop@viettvaustralia.com"><i class="fa-solid fa-envelope"></i> shop@viettvaustralia.com</a>
+                <span class="ml-20 hide-mobile"><i class="fa-solid fa-truck-fast"></i> Free Shipping on Orders Over $99</span>
+            </div>
+            <div class="flex-between" style="gap:20px;">
+                <a href="tel:+61400000000" class="hide-mobile"><i class="fa-solid fa-phone"></i> (04) 0000 0000</a>
+                <div class="vt-lang-switch"><button class="vt-lang-btn active">EN</button><button class="vt-lang-btn">VI</button></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="vt-navbar">
+        <div class="container flex-between">
+            <a href="index.html" class="vt-logo">
+                <div class="vt-logo-icon">VTV</div>
+                <div class="vt-logo-text"><span class="vt-logo-name">VIỆT TV AUSTRALIA</span><span class="vt-logo-tagline">Official Online Store</span></div>
+            </a>
+            <nav class="hide-mobile">
+                <ul class="vt-nav-links" style="list-style:none;display:flex;gap:32px;">
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="index.html#categories">Categories</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#blog">Blog</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="vt-nav-actions">
+                <a href="#" class="vt-cart-btn"><i class="fa-solid fa-bag-shopping"></i><span class="vt-cart-count">2</span></a>
+                <a href="shop.html" class="btn btn-primary hide-mobile"><i class="fa-solid fa-store"></i> Shop Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- PRODUCT DETAIL -->
+    <section class="vt-pd-hero">
+        <div class="container">
+            <div class="vt-breadcrumb">
+                <a href="index.html">Home</a> <span>/</span> <a href="shop.html">Shop</a> <span>/</span> <a href="shop.html">Fish Sauce</a> <span>/</span> <span>Nước Mắm Hoàng Gia</span>
+            </div>
+
+            <div class="vt-pd-layout">
+                <!-- Gallery -->
+                <div class="vt-pd-gallery">
+                    <div class="vt-pd-main-img">
+                        <img src="images/products/nuoc-mam.png" alt="Nước Mắm Hoàng Gia — Premium Vietnamese Fish Sauce 500ml" id="mainImage">
+                    </div>
+                    <div class="vt-pd-thumbs">
+                        <div class="vt-pd-thumb active"><img src="images/products/nuoc-mam.png" alt="Front view"></div>
+                        <div class="vt-pd-thumb"><img src="images/products/nuoc-mam.png" alt="Side view"></div>
+                        <div class="vt-pd-thumb"><img src="images/products/nuoc-mam.png" alt="Label detail"></div>
+                        <div class="vt-pd-thumb"><img src="images/products/nuoc-mam.png" alt="Packaging"></div>
+                    </div>
+                </div>
+
+                <!-- Info -->
+                <div class="vt-pd-info">
+                    <span class="vt-pd-badge">Best Seller</span>
+                    <h1 class="vt-pd-title">Nước Mắm Hoàng Gia — Premium Fish Sauce 500ml</h1>
+                    <div class="vt-pd-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span>4.9/5</span> · <a href="#reviews">48 Reviews</a>
+                    </div>
+
+                    <div class="vt-pd-price-box">
+                        <span class="vt-pd-price-big">$14.99</span>
+                        <span class="vt-pd-price-old-big">$18.99</span>
+                        <span class="vt-pd-save">Save 21%</span>
+                    </div>
+
+                    <p class="vt-pd-desc">
+                        Nước Mắm Hoàng Gia is crafted using a traditional Vietnamese recipe passed down through generations. Made with only the freshest anchovies and sea salt, aged naturally for 12+ months to develop its rich, complex umami flavour. Perfect for dipping, cooking, and marinating.
+                    </p>
+
+                    <ul class="vt-pd-meta">
+                        <li><strong>Brand</strong> <span>Hoàng Gia</span></li>
+                        <li><strong>Volume</strong> <span>500ml</span></li>
+                        <li><strong>Origin</strong> <span>Phú Quốc, Vietnam</span></li>
+                        <li><strong>Protein</strong> <span>30°N (Premium Grade)</span></li>
+                        <li><strong>SKU</strong> <span>VTV-NM-HG500</span></li>
+                        <li><strong>Availability</strong> <span style="color:var(--success);font-weight:600;"><i class="fa-solid fa-circle-check"></i> In Stock</span></li>
+                    </ul>
+
+                    <div class="vt-pd-qty">
+                        <span class="vt-qty-label">Quantity:</span>
+                        <div class="vt-qty-control">
+                            <button class="vt-qty-btn">−</button>
+                            <input type="text" class="vt-qty-val" value="1" readonly>
+                            <button class="vt-qty-btn">+</button>
+                        </div>
+                    </div>
+
+                    <div class="vt-pd-buttons">
+                        <button class="btn btn-primary btn-lg"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                        <button class="btn btn-gold btn-lg"><i class="fa-solid fa-bolt"></i> Buy Now</button>
+                    </div>
+
+                    <div class="vt-pd-trust-row">
+                        <div class="vt-pd-trust-item"><i class="fa-solid fa-truck-fast"></i> Free shipping $99+</div>
+                        <div class="vt-pd-trust-item"><i class="fa-solid fa-shield-halved"></i> Secure payment</div>
+                        <div class="vt-pd-trust-item"><i class="fa-solid fa-rotate-left"></i> Easy returns</div>
+                        <div class="vt-pd-trust-item"><i class="fa-solid fa-certificate"></i> 100% authentic</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TABS -->
+    <section class="section-padding" style="padding-top:40px;">
+        <div class="container">
+            <div class="vt-pd-tabs">
+                <button class="vt-pd-tab active">Description</button>
+                <button class="vt-pd-tab">Additional Info</button>
+                <button class="vt-pd-tab" id="reviews">Reviews (48)</button>
+            </div>
+
+            <div class="vt-tab-content">
+                <h3>About Nước Mắm Hoàng Gia</h3>
+                <p>Hoàng Gia Fish Sauce is produced on the island of Phú Quốc, famous worldwide for producing the finest fish sauce in Vietnam. Using only fresh-caught black anchovies and natural sea salt, each batch is aged for over 12 months in traditional wooden barrels.</p>
+                <p style="margin-top:16px;">This premium-grade fish sauce (30°N protein content) delivers an exceptionally rich, deep umami flavour that is impossible to replicate with industrial methods.</p>
+
+                <h3 style="margin-top:30px;">How to Use</h3>
+                <ul>
+                    <li><strong>Dipping Sauce:</strong> Mix with lime juice, chilli, garlic, and sugar for a classic Vietnamese dipping sauce</li>
+                    <li><strong>Marinade:</strong> Perfect for marinating meats, tofu, and seafood before grilling or roasting</li>
+                    <li><strong>Cooking:</strong> Add depth to stir-fries, soups, and braised dishes</li>
+                    <li><strong>Dressing:</strong> Create authentic Vietnamese salad dressings</li>
+                </ul>
+
+                <h3 style="margin-top:30px;">Customer Reviews</h3>
+                
+                <div class="vt-review">
+                    <div class="vt-review-avatar">TN</div>
+                    <div style="flex:1;">
+                        <div class="vt-review-header">
+                            <span class="vt-review-name">Thanh Nguyễn</span>
+                            <span class="vt-review-date">15 Apr 2026</span>
+                        </div>
+                        <div class="vt-review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="vt-review-text">Finally found authentic Phú Quốc fish sauce in Australia! The taste is exactly like what my grandmother used to make back in Vietnam. The aroma is incredible and a little goes a long way. Will definitely reorder.</p>
+                    </div>
+                </div>
+
+                <div class="vt-review">
+                    <div class="vt-review-avatar" style="background:var(--vt-navy);">ML</div>
+                    <div style="flex:1;">
+                        <div class="vt-review-header">
+                            <span class="vt-review-name">Mai Linh</span>
+                            <span class="vt-review-date">12 Apr 2026</span>
+                        </div>
+                        <div class="vt-review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="vt-review-text">Absolutely love this fish sauce. I've been buying the cheaper brands from the Asian grocery but this is on a completely different level. The flavour is so rich and complex. Came beautifully packaged too — perfect as a gift!</p>
+                    </div>
+                </div>
+
+                <div class="vt-review">
+                    <div class="vt-review-avatar" style="background:var(--vt-gold);color:var(--text-dark);">DS</div>
+                    <div style="flex:1;">
+                        <div class="vt-review-header">
+                            <span class="vt-review-name">David S.</span>
+                            <span class="vt-review-date">08 Apr 2026</span>
+                        </div>
+                        <div class="vt-review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                        <p class="vt-review-text">I'm not Vietnamese but I love Asian cooking. Saw this recommended on Việt TV Australia's YouTube channel and decided to try it. Game changer for my stir-fries and marinades. Fast shipping to Melbourne too!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RELATED PRODUCTS -->
+    <section class="section-padding" style="background:var(--bg-warm);">
+        <div class="container">
+            <div class="vt-section-title text-center">
+                <span class="vt-subheading">You May Also Like</span>
+                <h2>Related Products</h2>
+            </div>
+            <div class="vt-products-grid">
+                <div class="vt-product-card">
+                    <div class="vt-product-img"><img src="images/products/yen-sao.png" alt="Yến Sào"></div>
+                    <div class="vt-product-info">
+                        <div class="vt-product-category">Bird's Nest · Yến Sào</div>
+                        <h3 class="vt-product-name"><a href="product.html">Yến Sào Khánh Hòa Sanest (6 Pack)</a></h3>
+                        <div class="vt-product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><span>(32)</span></div>
+                        <div class="vt-product-price"><span class="vt-price-current">$39.99</span></div>
+                    </div>
+                    <button class="vt-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </div>
+                <div class="vt-product-card">
+                    <div class="vt-product-img"><img src="images/products/gia-vi.png" alt="Gia Vị"></div>
+                    <div class="vt-product-info">
+                        <div class="vt-product-category">Spices · Gia Vị</div>
+                        <h3 class="vt-product-name"><a href="product.html">Bộ Gia Vị Việt Nam — Spice Gift Set</a></h3>
+                        <div class="vt-product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><span>(14)</span></div>
+                        <div class="vt-product-price"><span class="vt-price-current">$34.99</span></div>
+                    </div>
+                    <button class="vt-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </div>
+                <div class="vt-product-card">
+                    <div class="vt-product-img"><img src="images/products/pho-kit.png" alt="Phở Kit"></div>
+                    <div class="vt-product-info">
+                        <div class="vt-product-category">Noodles · Mì Phở</div>
+                        <h3 class="vt-product-name"><a href="product.html">Premium Phở Kit — Authentic Bone Broth</a></h3>
+                        <div class="vt-product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(41)</span></div>
+                        <div class="vt-product-price"><span class="vt-price-current">$18.99</span></div>
+                    </div>
+                    <button class="vt-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="vt-footer">
+        <div class="container">
+            <div class="vt-footer-bottom" style="border:none;">
+                <p>© 2026 Việt TV Australia. All Rights Reserved. | Powered by WooCommerce + Stripe</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

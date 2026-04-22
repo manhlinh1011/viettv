@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop All Products | Việt TV Australia Shop</title>
+    <meta name="description" content="Browse all premium Vietnamese products. Fish sauce, bird's nest, cordyceps, tea, spices & more. Free shipping on orders over $99.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Shop Page Specific */
+        .vt-shop-hero {
+            background: linear-gradient(135deg, var(--vt-dark) 0%, var(--vt-navy) 100%);
+            color: #fff;
+            padding: 50px 0 40px;
+            text-align: center;
+        }
+        .vt-shop-hero h1 { color: #fff; font-size: 2.8rem; margin-bottom: 10px; }
+        .vt-shop-hero p { color: rgba(255,255,255,0.7); font-size: 1.05rem; }
+        .vt-breadcrumb { display: flex; gap: 8px; justify-content: center; margin-bottom: 16px; font-size: 0.85rem; color: rgba(255,255,255,0.5); }
+        .vt-breadcrumb a { color: var(--vt-gold); }
+
+        .vt-shop-layout { display: flex; gap: 30px; align-items: flex-start; }
+        .vt-shop-sidebar { width: 260px; flex-shrink: 0; }
+        .vt-shop-main { flex: 1; }
+
+        .vt-filter-card { background: var(--bg-white); border: 1px solid var(--border-light); border-radius: var(--radius); padding: 24px; margin-bottom: 20px; }
+        .vt-filter-card h4 { font-family: var(--font-body); font-size: 0.95rem; font-weight: 700; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--border-light); }
+        .vt-filter-list { list-style: none; }
+        .vt-filter-list li { margin-bottom: 10px; }
+        .vt-filter-list a { font-size: 0.9rem; color: var(--text-body); display: flex; justify-content: space-between; align-items: center; padding: 6px 0; transition: color 0.2s; }
+        .vt-filter-list a:hover { color: var(--vt-red); }
+        .vt-filter-count { background: var(--bg-warm); color: var(--text-light); font-size: 0.75rem; padding: 2px 8px; border-radius: 10px; }
+        .vt-filter-list li.active a { color: var(--vt-red); font-weight: 600; }
+        .vt-price-range { display: flex; gap: 10px; align-items: center; margin-top: 10px; }
+        .vt-price-input { width: 100%; padding: 8px 12px; border: 1px solid var(--border-light); border-radius: 6px; font-size: 0.85rem; font-family: var(--font-body); }
+
+        .vt-shop-toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; padding: 14px 20px; background: var(--bg-white); border: 1px solid var(--border-light); border-radius: var(--radius); }
+        .vt-result-count { font-size: 0.9rem; color: var(--text-body); }
+        .vt-result-count strong { color: var(--text-dark); }
+        .vt-sort-select { padding: 8px 16px; border: 1px solid var(--border-light); border-radius: 6px; font-family: var(--font-body); font-size: 0.85rem; color: var(--text-dark); background: var(--bg-white); cursor: pointer; }
+
+        .vt-shop-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .vt-pagination { display: flex; justify-content: center; gap: 8px; margin-top: 50px; }
+        .vt-page-btn { width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 0.9rem; border: 1px solid var(--border-light); background: var(--bg-white); color: var(--text-dark); cursor: pointer; transition: all 0.2s; font-family: var(--font-body); }
+        .vt-page-btn:hover, .vt-page-btn.active { background: var(--vt-red); color: #fff; border-color: var(--vt-red); }
+
+        @media (max-width: 991px) { .vt-shop-sidebar { display: none; } .vt-shop-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 768px) { .vt-shop-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="vt-top-bar">
+        <div class="container flex-between">
+            <div>
+                <a href="mailto:shop@viettvaustralia.com"><i class="fa-solid fa-envelope"></i> shop@viettvaustralia.com</a>
+                <span class="ml-20 hide-mobile"><i class="fa-solid fa-truck-fast"></i> Free Shipping on Orders Over $99</span>
+            </div>
+            <div class="flex-between" style="gap:20px;">
+                <a href="tel:+61400000000" class="hide-mobile"><i class="fa-solid fa-phone"></i> (04) 0000 0000</a>
+                <div class="vt-lang-switch"><button class="vt-lang-btn active">EN</button><button class="vt-lang-btn">VI</button></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="vt-navbar">
+        <div class="container flex-between">
+            <a href="index.html" class="vt-logo">
+                <div class="vt-logo-icon">VTV</div>
+                <div class="vt-logo-text">
+                    <span class="vt-logo-name">VIỆT TV AUSTRALIA</span>
+                    <span class="vt-logo-tagline">Official Online Store</span>
+                </div>
+            </a>
+            <nav class="hide-mobile">
+                <ul class="vt-nav-links" style="list-style:none;display:flex;gap:32px;">
+                    <li><a href="shop.html" style="color:var(--vt-red);">Shop</a></li>
+                    <li><a href="index.html#categories">Categories</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#blog">Blog</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="vt-nav-actions">
+                <a href="#" class="vt-cart-btn"><i class="fa-solid fa-bag-shopping"></i><span class="vt-cart-count">2</span></a>
+                <a href="shop.html" class="btn btn-primary hide-mobile"><i class="fa-solid fa-store"></i> Shop Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SHOP HERO -->
+    <section class="vt-shop-hero">
+        <div class="container">
+            <div class="vt-breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Shop</span></div>
+            <h1>Our Products</h1>
+            <p>Premium Vietnamese goods — delivered Australia-wide</p>
+        </div>
+    </section>
+
+    <!-- SHOP CONTENT -->
+    <section class="section-padding" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="vt-shop-layout">
+                <!-- SIDEBAR -->
+                <aside class="vt-shop-sidebar">
+                    <div class="vt-filter-card">
+                        <h4><i class="fa-solid fa-list" style="margin-right:8px;color:var(--vt-red);"></i> Categories</h4>
+                        <ul class="vt-filter-list">
+                            <li class="active"><a href="#">All Products <span class="vt-filter-count">18</span></a></li>
+                            <li><a href="#">Fish Sauce · Nước Mắm <span class="vt-filter-count">4</span></a></li>
+                            <li><a href="#">Bird's Nest · Yến Sào <span class="vt-filter-count">3</span></a></li>
+                            <li><a href="#">Cordyceps · Đông Trùng <span class="vt-filter-count">3</span></a></li>
+                            <li><a href="#">Tea · Trà <span class="vt-filter-count">4</span></a></li>
+                            <li><a href="#">Spices · Gia Vị <span class="vt-filter-count">2</span></a></li>
+                            <li><a href="#">Gift Sets · Quà Tặng <span class="vt-filter-count">2</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="vt-filter-card">
+                        <h4><i class="fa-solid fa-dollar-sign" style="margin-right:8px;color:var(--vt-red);"></i> Price Range</h4>
+                        <div class="vt-price-range">
+                            <input type="text" class="vt-price-input" placeholder="$0" value="$0">
+                            <span style="color:var(--text-light);">—</span>
+                            <input type="text" class="vt-price-input" placeholder="$200" value="$200">
+                        </div>
+                        <button class="btn btn-primary" style="width:100%;margin-top:12px;padding:10px;font-size:0.85rem;">Filter</button>
+                    </div>
+                    <div class="vt-filter-card">
+                        <h4><i class="fa-solid fa-star" style="margin-right:8px;color:var(--vt-gold);"></i> Rating</h4>
+                        <ul class="vt-filter-list">
+                            <li><a href="#"><span style="color:var(--vt-gold);">★★★★★</span> <span class="vt-filter-count">12</span></a></li>
+                            <li><a href="#"><span style="color:var(--vt-gold);">★★★★</span><span style="color:var(--border-light);">★</span> <span class="vt-filter-count">5</span></a></li>
+                            <li><a href="#"><span style="color:var(--vt-gold);">★★★</span><span style="color:var(--border-light);">★★</span> <span class="vt-filter-count">1</span></a></li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <!-- MAIN -->
+                <div class="vt-shop-main">
+                    <div class="vt-shop-toolbar">
+                        <span class="vt-result-count">Showing <strong>1–6</strong> of <strong>18</strong> products</span>
+                        <select class="vt-sort-select">
+                            <option>Sort by: Featured</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Newest First</option>
+                            <option>Best Selling</option>
+                        </select>
+                    </div>
+
+                    <div class="vt-shop-grid">
+                        <!-- Product 1 -->
+                        <div class="vt-product-card">
+                            <span class="vt-product-badge vt-badge-hot">Best Seller</span>
+                            <div class="vt-product-img"><img src="images/products/nuoc-mam.png" alt="Nước Mắm Hoàng Gia"><div class="vt-product-actions"><button class="vt-action-btn"><i class="fa-solid fa-eye"></i></button><button class="vt-action-btn"><i class="fa-solid fa-heart"></i></button></div></div>
+                            <div class="vt-product-info">
+                                <div class="vt-product-category">Fish Sauce · Nước Mắm</div>
+                                <h3 class="vt-product-name"><a href="product.html">Nước Mắm Hoàng Gia — Premium 500ml</a></h3>
+                                <div class="vt-product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(48)</span></div>
+                                <div class="vt-product-price"><span class="vt-price-current">$14.99</span></div>
+                            </div>
+                            <button class="vt-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                        </div>
+                        <!-- Product 2 -->
+                        <div class="vt-product-card">
+                            <span class="vt-product-badge vt-badge-new">New</span>
+                            <div class="vt-product-img"><img src="images/products/yen-sao.png" alt="Yến Sào Khánh Hòa"><div class="vt-product-actions"><button class="vt-action-btn"><i class="fa-solid fa-eye"></i></button><button class="vt-action-btn"><i class="fa-solid fa-heart"></i></button></div></div>
+                            <div class="vt-product-info">
+                                <div class="vt-product-category">Bird's Nest · Yến Sào</div>
+                                <h3 class="vt-product-name"><a href="product.html">Yến Sào Khánh Hòa Sanest (6 Pack)</a></h3>
+                                <div class="vt-product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><span>(32)</span></div>
+                                <div class="vt-product-price"><span class="vt-price-current">$39.99</span><span class="vt-price-old">$45.00</span></div>
+                            </div>
+                            <button class="vt-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                        </div>
+                        <!-- Product 3 -->
+                        <div class="vt-product-card">
+                            <span class="vt-product-badge vt-badge-sale">Premium</span>
+                            <div class="vt-product-img"><img src="images/products/dong-trung.png" alt="Đông Trùng Hạ Thảo"><div class="vt-product-actions"><button class="vt-action-btn"><i class="fa-solid fa-eye"></i></button><button class="vt-action-btn"><i class="fa-solid fa-heart"></i></button></div></div>
+                            <div class="vt-product-info">
+                                <div class="vt-product-category">Health · Đông Trùng Hạ Thảo</div>
+                                <h3 class="vt-product-name"><a href="product.html">Đông Trùng Hạ Thảo — Gift Box 100g</a></h3>
+                                <div class="vt-product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(27)</span></div>
+                                <div class="vt-product-price"><span class="vt-price-current">$89.99</span><span class="vt-price-old">$110.00</span></div>
+                            </div>
+                            <button class="vt-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                        </div>
+                        <!-- Product 4 -->
+                        <div class="vt-product-card">
+                            <div class="vt-product-img"><img src="images/products/tra-sen.png" alt="Trà Sen Tây Hồ"><div class="vt-product-actions"><button class="vt-action-btn"><i class="fa-solid fa-eye"></i></button><button class="vt-action-btn"><i class="fa-solid fa-heart"></i></button></div></div>
+                            <div class="vt-product-info">
+                                <div class="vt-product-category">Tea · Trà</div>
+                                <h3 class="vt-product-name"><a href="product.html">Trà Sen Tây Hồ — Lotus Tea Premium 200g</a></h3>
+                                <div class="vt-product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(19)</span></div>
+                                <div class="vt-product-price"><span class="vt-price-current">$24.99</span></div>
+                            </div>
+                            <button class="vt-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                        </div>
+                        <!-- Product 5 -->
+                        <div class="vt-product-card">
+                            <span class="vt-product-badge vt-badge-new">New</span>
+                            <div class="vt-product-img"><img src="images/products/gia-vi.png" alt="Bộ Gia Vị Việt Nam"><div class="vt-product-actions"><button class="vt-action-btn"><i class="fa-solid fa-eye"></i></button><button class="vt-action-btn"><i class="fa-solid fa-heart"></i></button></div></div>
+                            <div class="vt-product-info">
+                                <div class="vt-product-category">Spices · Gia Vị</div>
+                                <h3 class="vt-product-name"><a href="product.html">Bộ Gia Vị Việt Nam — Spice Gift Set</a></h3>
+                                <div class="vt-product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><span>(14)</span></div>
+                                <div class="vt-product-price"><span class="vt-price-current">$34.99</span></div>
+                            </div>
+                            <button class="vt-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                        </div>
+                        <!-- Product 6 -->
+                        <div class="vt-product-card">
+                            <span class="vt-product-badge vt-badge-hot">Popular</span>
+                            <div class="vt-product-img"><img src="images/products/pho-kit.png" alt="Premium Phở Kit"><div class="vt-product-actions"><button class="vt-action-btn"><i class="fa-solid fa-eye"></i></button><button class="vt-action-btn"><i class="fa-solid fa-heart"></i></button></div></div>
+                            <div class="vt-product-info">
+                                <div class="vt-product-category">Noodles · Mì Phở</div>
+                                <h3 class="vt-product-name"><a href="product.html">Premium Phở Kit — Authentic Bone Broth</a></h3>
+                                <div class="vt-product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(41)</span></div>
+                                <div class="vt-product-price"><span class="vt-price-current">$18.99</span></div>
+                            </div>
+                            <button class="vt-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- PAGINATION -->
+                    <div class="vt-pagination">
+                        <button class="vt-page-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="vt-page-btn active">1</button>
+                        <button class="vt-page-btn">2</button>
+                        <button class="vt-page-btn">3</button>
+                        <button class="vt-page-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="vt-footer">
+        <div class="container">
+            <div class="vt-footer-bottom" style="border:none;">
+                <p>© 2026 Việt TV Australia. All Rights Reserved. | Powered by WooCommerce + Stripe</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
